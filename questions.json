@@ -927,5 +927,525 @@
         "note": "It's spent more than 8 years on the UK charts."
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "theme": "Weird & Wonderful Animals",
+    "emoji": "🦦",
+    "intro": "Fresh batch! These ones are fun, promise 😌",
+    "questions": [
+      {
+        "question": "Which animals hold hands while they sleep so they don't float away from each other?",
+        "answers": ["Sea otters", "otters", "sea otter", "otter"],
+        "hint": "They nap floating on their backs in the ocean 🌊",
+        "note": "Sea otters also have a pocket of loose skin under each arm where they keep their favorite rock for cracking open shellfish."
+      },
+      {
+        "question": "How many hearts does an octopus have?",
+        "answers": ["3", "three"],
+        "hint": "More than one, fewer than four 🐙",
+        "note": "Two hearts pump blood to the gills and one pumps it to the rest of the body. Their blood is blue, too!"
+      },
+      {
+        "question": "Which bird is the only one that can fly backwards?",
+        "answers": ["Hummingbird", "hummingbirds", "humming bird"],
+        "hint": "It's tiny and its wings make a buzzing sound",
+        "note": "Their wings beat up to about 80 times a second, and their hearts can beat over 1,000 times a minute."
+      },
+      {
+        "question": "What's the only mammal that can truly fly (not just glide)?",
+        "answers": ["Bat", "bats"],
+        "hint": "🦇",
+        "note": "There are over 1,400 kinds of bats. That's about 1 in every 5 mammal species on Earth!"
+      },
+      {
+        "question": "Which animal makes cube-shaped poop?",
+        "answers": ["Wombat", "wombats"],
+        "hint": "It's a chubby little Australian marsupial",
+        "note": "Wombats stack their cubes on rocks and logs to mark their territory. The square shape keeps them from rolling away."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "theme": "Food Origins",
+    "emoji": "🍟",
+    "questions": [
+      {
+        "question": "Which fruit used to be called the \"Chinese gooseberry\" before it was renamed after New Zealand's national bird?",
+        "answers": ["Kiwi", "kiwifruit", "kiwi fruit", "kiwis"],
+        "hint": "Fuzzy brown outside, green inside 🥝",
+        "note": "New Zealand farmers renamed it in the 1950s to sell it overseas. It actually comes from China."
+      },
+      {
+        "question": "Caesar salad was invented in which country?",
+        "answers": ["Mexico"],
+        "hint": "It was invented in Tijuana 🌮",
+        "note": "An Italian chef named Caesar Cardini threw it together in his Tijuana restaurant in 1924. It has nothing to do with Julius Caesar."
+      },
+      {
+        "question": "Marzipan is a sweet paste made mostly from which nut?",
+        "answers": ["Almond", "almonds"],
+        "hint": "It's the nut in almond milk 🥛",
+        "note": "Marzipan is mostly ground almonds and sugar. People shape it into tiny fruits and animals, especially around the holidays."
+      },
+      {
+        "question": "Which bright red-orange spice comes from the threads of a crocus flower, and costs more than gold by weight?",
+        "answers": ["Saffron"],
+        "hint": "It turns paella and risotto yellow",
+        "note": "Each flower has only 3 threads, and they're all picked by hand. It takes about 75,000 flowers to make a pound."
+      },
+      {
+        "question": "Which breakfast cereal was invented by a doctor at a health spa in Battle Creek, Michigan?",
+        "answers": ["Corn Flakes", "cornflakes", "corn flake", "kelloggs corn flakes"],
+        "hint": "Kellogg's makes it, and there's a rooster on the box 🐓",
+        "note": "Dr. John Harvey Kellogg and his brother Will made it in the 1890s as a bland health food. Will later started the Kellogg company."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "theme": "Planet Earth",
+    "emoji": "🌋",
+    "questions": [
+      {
+        "question": "What's the tallest mountain in the world above sea level?",
+        "answers": ["Mount Everest", "everest", "mt everest", "mt. everest"],
+        "hint": "It's in the Himalayas 🏔️",
+        "note": "Everest is about 29,000 feet tall. But Mauna Kea in Hawaii is taller if you measure from its base on the ocean floor!"
+      },
+      {
+        "question": "What's the largest desert in the world? (Hint: it's not the Sahara)",
+        "answers": ["Antarctica", "antarctic", "antarctic desert"],
+        "hint": "It's not hot at all 🥶",
+        "note": "A desert is any place that gets very little rain or snow, and Antarctica barely gets any. The Sahara is the biggest hot desert."
+      },
+      {
+        "question": "What's the longest river in Africa?",
+        "answers": ["Nile", "the nile", "nile river"],
+        "hint": "It flows through Egypt past the pyramids",
+        "note": "The Nile is over 4,000 miles long and flows through 11 countries."
+      },
+      {
+        "question": "Melted rock is called magma while it's underground. What's it called once it comes out of a volcano?",
+        "answers": ["Lava"],
+        "hint": "The floor is ___ 🔥",
+        "note": "Lava can be over 2,000°F when it comes out. That's hot enough to melt most metals."
+      },
+      {
+        "question": "What's the biggest ocean on Earth?",
+        "answers": ["Pacific", "pacific ocean"],
+        "hint": "Hawaii is right in the middle of it",
+        "note": "The Pacific is bigger than all of Earth's land put together."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "theme": "Pop Music",
+    "emoji": "🎤",
+    "questions": [
+      {
+        "question": "Whose fans call themselves \"Swifties\"?",
+        "answers": ["Taylor Swift", "taylor", "swift"],
+        "hint": "Shake it off 💃",
+        "note": "Her Eras Tour made over $2 billion, the most of any concert tour ever."
+      },
+      {
+        "question": "Which singer was born Stefani Germanotta?",
+        "answers": ["Lady Gaga", "gaga"],
+        "hint": "Rah rah ah-ah-ah, ro mah ro-mah-mah 🎶",
+        "note": "She picked her stage name from the Queen song \"Radio Ga Ga.\""
+      },
+      {
+        "question": "Which band sang \"Bohemian Rhapsody\"?",
+        "answers": ["Queen"],
+        "hint": "Their lead singer was Freddie Mercury 👑",
+        "note": "Their label thought it was too long for radio at nearly 6 minutes. It went to No. 1 in the UK anyway."
+      },
+      {
+        "question": "Which K-pop group's fans are called the ARMY?",
+        "answers": ["BTS", "bangtan boys", "bangtan sonyeondan"],
+        "hint": "Their hit songs include \"Dynamite\" and \"Butter\"",
+        "note": "BTS stands for Bangtan Sonyeondan, which roughly means \"Bulletproof Boy Scouts.\""
+      },
+      {
+        "question": "Who released \"Thriller,\" the best-selling album of all time?",
+        "answers": ["Michael Jackson", "mj", "michael"],
+        "hint": "The King of Pop 🧤",
+        "note": "Thriller has sold around 70 million copies. Seven of its nine songs became Top 10 hits."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "theme": "Your Brain",
+    "emoji": "🧠",
+    "questions": [
+      {
+        "question": "What's the colored part of your eye called?",
+        "answers": ["Iris", "irises"],
+        "hint": "It's also the name of a flower 🌸",
+        "note": "It's named after Iris, the Greek goddess of the rainbow. Your iris pattern is more unique than your fingerprint."
+      },
+      {
+        "question": "What's the French phrase for the feeling that you've already lived a moment before?",
+        "answers": ["Déjà vu", "deja vu", "dejavu"],
+        "hint": "It means \"already seen\" 👀",
+        "note": "Scientists think it happens when your brain briefly mixes up a new moment with a memory."
+      },
+      {
+        "question": "What's the fear of spiders called?",
+        "answers": ["Arachnophobia"],
+        "hint": "Spiders are arachnids 🕷️",
+        "note": "It's one of the most common fears in the world, even though most spiders are harmless to people."
+      },
+      {
+        "question": "Which hormone does your body make when it gets dark that makes you sleepy?",
+        "answers": ["Melatonin"],
+        "hint": "People take it as a sleep supplement 😴",
+        "note": "Phone screens' blue light can slow down melatonin, which is why scrolling in bed keeps you awake."
+      },
+      {
+        "question": "Which of your five senses is most strongly tied to memory?",
+        "answers": ["Smell", "scent", "sense of smell", "nose", "smelling"],
+        "hint": "👃",
+        "note": "Smell signals go almost straight to the parts of your brain that handle memory and emotion. That's why a smell can take you right back to a moment."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "theme": "Movies",
+    "emoji": "🍿",
+    "questions": [
+      {
+        "question": "In \"The Wizard of Oz\" movie, what color are Dorothy's magic slippers?",
+        "answers": ["Ruby red", "red", "ruby"],
+        "hint": "There's no place like home 👠",
+        "note": "In the book they're silver! The movie made them ruby red to show off its new Technicolor."
+      },
+      {
+        "question": "What's the name of the lion cub who grows up to be king in \"The Lion King\"?",
+        "answers": ["Simba"],
+        "hint": "Hakuna matata 🦁",
+        "note": "\"Simba\" means \"lion\" in Swahili."
+      },
+      {
+        "question": "Which movie is Arnold Schwarzenegger's line \"I'll be back\" from?",
+        "answers": ["The Terminator", "terminator"],
+        "hint": "He plays a robot from the future 🤖",
+        "note": "Arnold wanted to say \"I will be back\" because he thought it sounded more like a robot. The director said no."
+      },
+      {
+        "question": "What's the name of Leonardo DiCaprio's character in \"Titanic\"?",
+        "answers": ["Jack", "jack dawson"],
+        "hint": "\"I'm the king of the world!\" 🚢",
+        "note": "Matthew McConaughey nearly got the role before Leo won it."
+      },
+      {
+        "question": "Which hobbit carries the One Ring to Mordor in \"The Lord of the Rings\"?",
+        "answers": ["Frodo", "frodo baggins"],
+        "hint": "His best friend is Sam 💍",
+        "note": "All three Lord of the Rings movies were filmed at the same time in New Zealand, over more than a year."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "theme": "Around the World",
+    "emoji": "✈️",
+    "questions": [
+      {
+        "question": "Which country is home to the mountaintop Inca city of Machu Picchu?",
+        "answers": ["Peru"],
+        "hint": "Its capital is Lima 🦙",
+        "note": "Machu Picchu was built in the 1400s, and the outside world barely knew about it until 1911."
+      },
+      {
+        "question": "What's the smallest country in the world?",
+        "answers": ["Vatican City", "vatican", "the vatican", "holy see"],
+        "hint": "The Pope lives there",
+        "note": "It's only about 0.17 square miles. That's smaller than Central Park!"
+      },
+      {
+        "question": "Which country has the most pyramids? (It's not Egypt!)",
+        "answers": ["Sudan"],
+        "hint": "It's Egypt's neighbor to the south",
+        "note": "Sudan has over 200 pyramids, almost twice as many as Egypt. They're smaller and have steeper sides."
+      },
+      {
+        "question": "The Eiffel Tower was only supposed to stand for how many years?",
+        "answers": ["20", "twenty"],
+        "hint": "Two decades",
+        "note": "It was built for the 1889 World's Fair. It got to stay because it made a great radio antenna."
+      },
+      {
+        "question": "Which Italian city is built on canals and is famous for its gondolas?",
+        "answers": ["Venice", "venezia"],
+        "hint": "There are no cars allowed there 🚣",
+        "note": "Venice is built on over 100 small islands, all connected by about 400 bridges."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "theme": "Everyday Science",
+    "emoji": "⚡",
+    "questions": [
+      {
+        "question": "Which gas do plants take in that we breathe out?",
+        "answers": ["Carbon dioxide", "co2"],
+        "hint": "Its formula is CO₂",
+        "note": "Plants use it with sunlight and water to make sugar for food, and they give off the oxygen we breathe."
+      },
+      {
+        "question": "What's the most common gas in the air we breathe? (It's not oxygen!)",
+        "answers": ["Nitrogen"],
+        "hint": "Its symbol is N",
+        "note": "Air is about 78% nitrogen and only about 21% oxygen."
+      },
+      {
+        "question": "What's the hardest natural material on Earth?",
+        "answers": ["Diamond", "diamonds"],
+        "hint": "A girl's best friend 💎",
+        "note": "Diamonds are made of pure carbon, the same element as pencil lead. The atoms are just arranged differently."
+      },
+      {
+        "question": "A bolt of lightning is hotter than the surface of what?",
+        "answers": ["The sun", "sun"],
+        "hint": "☀️",
+        "note": "Lightning can hit around 50,000°F. That's about five times hotter than the sun's surface."
+      },
+      {
+        "question": "What's the word for animals that sleep during the day and are active at night?",
+        "answers": ["Nocturnal"],
+        "hint": "Like owls and raccoons 🦉",
+        "note": "Animals awake during the day are diurnal. Ones that are most active at dawn and dusk, like cats, are crepuscular."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "theme": "TV Shows",
+    "emoji": "📺",
+    "questions": [
+      {
+        "question": "In \"SpongeBob SquarePants,\" what's the name of the restaurant where SpongeBob works?",
+        "answers": ["Krusty Krab", "the krusty krab", "crusty crab"],
+        "hint": "Home of the Krabby Patty 🍔",
+        "note": "The show's creator, Stephen Hillenburg, was a marine biology teacher before he became a cartoonist."
+      },
+      {
+        "question": "In \"Stranger Things,\" what's the name of the girl with psychic powers?",
+        "answers": ["Eleven", "11", "el"],
+        "hint": "It's a number, and she loves Eggos 🧇",
+        "note": "Millie Bobby Brown shaved her head for the role. She was only 11 when filming started."
+      },
+      {
+        "question": "What's the name of the dad in \"The Simpsons\"?",
+        "answers": ["Homer", "homer simpson"],
+        "hint": "D'oh! 🍩",
+        "note": "Creator Matt Groening named Homer, Marge, Lisa, and Maggie after his own family."
+      },
+      {
+        "question": "In \"Breaking Bad,\" what subject does Walter White teach?",
+        "answers": ["Chemistry", "chem"],
+        "hint": "🧪",
+        "note": "The show had real chemists as consultants, including one from the DEA, to keep the science believable."
+      },
+      {
+        "question": "In \"Grey's Anatomy,\" what's the nickname of Dr. Derek Shepherd?",
+        "answers": ["McDreamy", "mc dreamy", "dreamy"],
+        "hint": "His friend Mark's nickname was McSteamy 😍",
+        "note": "Grey's Anatomy is the longest-running medical drama on prime-time TV in the US."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "theme": "Kings & Queens",
+    "emoji": "👑",
+    "questions": [
+      {
+        "question": "Which English king had six wives?",
+        "answers": ["Henry VIII", "henry 8", "henry the eighth", "henry the 8th", "henry viii", "king henry viii", "henry"],
+        "hint": "He's a Tudor king, and there were eight kings with his name 🍗",
+        "note": "The rhyme for his wives' fates is \"divorced, beheaded, died, divorced, beheaded, survived.\""
+      },
+      {
+        "question": "Which queen of Egypt was famously linked to Julius Caesar and Mark Antony?",
+        "answers": ["Cleopatra", "cleopatra vii"],
+        "hint": "She's often shown with dark eyeliner and a snake 🐍",
+        "note": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid."
+      },
+      {
+        "question": "Which French queen supposedly said \"Let them eat cake\" (even though she probably never did)?",
+        "answers": ["Marie Antoinette", "antoinette", "marie"],
+        "hint": "She lost her head in the French Revolution 🍰",
+        "note": "The quote showed up in a book written when she was still a child, so it probably wasn't her."
+      },
+      {
+        "question": "Which British queen was on the throne for 70 years?",
+        "answers": ["Queen Elizabeth II", "elizabeth", "queen elizabeth", "elizabeth ii", "elizabeth 2", "elizabeth the second"],
+        "hint": "She loved corgis 🐕",
+        "note": "She ruled from 1952 to 2022, the longest of any British monarch, and had more than 30 corgis over her life."
+      },
+      {
+        "question": "Which Mongol ruler built the largest connected land empire in history?",
+        "answers": ["Genghis Khan", "genghis", "chinggis khan", "ghengis khan"],
+        "hint": "His last name is Khan",
+        "note": "Scientists estimate that about 1 in 200 men alive today are related to him."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "theme": "Sweet Treats",
+    "emoji": "🍰",
+    "questions": [
+      {
+        "question": "The Aztecs used which beans as money?",
+        "answers": ["Cacao", "cocoa", "cacao beans", "cocoa beans", "chocolate"],
+        "hint": "They're what chocolate is made from 🍫",
+        "note": "The Aztecs drank chocolate too, but it was bitter and spicy, not sweet like today's."
+      },
+      {
+        "question": "Which Italian dessert's name means \"pick me up\"?",
+        "answers": ["Tiramisu"],
+        "hint": "It's made with coffee and ladyfingers ☕",
+        "note": "The \"pick me up\" is probably from the espresso and cocoa in it."
+      },
+      {
+        "question": "One of the inventors of the cotton candy machine had which surprising job?",
+        "answers": ["Dentist", "dentists"],
+        "hint": "Ironic, since sugar is bad for your teeth 🦷",
+        "note": "Dentist William Morrison and candy maker John Wharton sold it at the 1904 World's Fair as \"Fairy Floss.\""
+      },
+      {
+        "question": "Which sweet, sticky food made by bees basically never goes bad?",
+        "answers": ["Honey"],
+        "hint": "🐝",
+        "note": "Archaeologists have found jars of honey in Egyptian tombs that are thousands of years old and still safe to eat."
+      },
+      {
+        "question": "What's the most popular ice cream flavor in America?",
+        "answers": ["Vanilla"],
+        "hint": "It's the classic plain one 🍦",
+        "note": "Vanilla comes from the seed pod of an orchid. It's the second most expensive spice, after saffron."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "theme": "Dinosaurs",
+    "emoji": "🦖",
+    "questions": [
+      {
+        "question": "Which dinosaur's name means \"tyrant lizard king\"?",
+        "answers": ["T. rex", "tyrannosaurus rex", "tyrannosaurus", "trex", "t rex"],
+        "hint": "Tiny arms, huge teeth 🦖",
+        "note": "A T. rex bite was one of the strongest of any land animal ever, strong enough to crush a car."
+      },
+      {
+        "question": "Which dinosaur had three horns on its face and a big frill on its head?",
+        "answers": ["Triceratops"],
+        "hint": "\"Tri\" means three",
+        "note": "Triceratops lived at the same time as T. rex, and fossils show T. rex bite marks on Triceratops bones."
+      },
+      {
+        "question": "Which animals alive today are the closest relatives of dinosaurs?",
+        "answers": ["Birds", "bird", "chickens"],
+        "hint": "🐔",
+        "note": "Scientists actually count birds as living dinosaurs. Chickens are some of T. rex's closest living relatives."
+      },
+      {
+        "question": "Which dinosaur had big plates on its back and a brain about the size of a walnut?",
+        "answers": ["Stegosaurus"],
+        "hint": "It had spikes on its tail too",
+        "note": "Stegosaurus died out so long before T. rex that T. rex lived closer in time to us than to Stegosaurus."
+      },
+      {
+        "question": "What's the name for a scientist who studies fossils?",
+        "answers": ["Paleontologist", "palaeontologist", "paleontology", "paleontologists"],
+        "hint": "Ross from Friends was one 🦴",
+        "note": "The word comes from Greek words meaning \"old,\" \"being,\" and \"study.\""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "theme": "Wild Weather",
+    "emoji": "⛈️",
+    "questions": [
+      {
+        "question": "What do you call a scientist who studies the weather?",
+        "answers": ["Meteorologist", "meteorologists", "weatherman", "weather man"],
+        "hint": "It sounds like it should be about meteors ☄️",
+        "note": "The name comes from the Greek word \"meteoros,\" meaning \"high in the sky.\" Back then it covered anything up there, weather included."
+      },
+      {
+        "question": "What's the calm center of a hurricane called?",
+        "answers": ["The eye", "eye", "eye of the storm"],
+        "hint": "👁️",
+        "note": "Inside the eye it can be sunny and calm, with the strongest winds spinning all around it."
+      },
+      {
+        "question": "How many sides or arms does every snowflake have?",
+        "answers": ["6", "six"],
+        "hint": "❄️ count them!",
+        "note": "The way water molecules lock together when they freeze always makes a six-sided shape."
+      },
+      {
+        "question": "What's a rainbow called when it's made by moonlight at night?",
+        "answers": ["Moonbow", "moon bow", "lunar rainbow", "moonbows"],
+        "hint": "Moon + rainbow 🌙",
+        "note": "They usually look white to us because our eyes can't see colors well in dim light. A camera can pick up the colors."
+      },
+      {
+        "question": "What are the big, puffy, cotton-ball clouds called?",
+        "answers": ["Cumulus", "cumulus clouds"],
+        "hint": "Starts with \"cumu-\" ☁️",
+        "note": "An average puffy cumulus cloud weighs about a million pounds, but it floats because the weight is spread out over a huge space."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "theme": "Winter Holidays",
+    "emoji": "🎄",
+    "intro": "Getting festive 🎁",
+    "questions": [
+      {
+        "question": "Which reindeer has a red nose?",
+        "answers": ["Rudolph", "rudolf", "rudolph the red nosed reindeer"],
+        "hint": "\"…had a very shiny nose\" 🦌",
+        "note": "Rudolph was made up in 1939 for a coloring book given out by the Montgomery Ward department store."
+      },
+      {
+        "question": "The Christmas tree tradition started in which country?",
+        "answers": ["Germany"],
+        "hint": "Its capital is Berlin 🇩🇪",
+        "note": "Germans started bringing decorated trees indoors around the 1500s. The tradition caught on in England in the 1840s."
+      },
+      {
+        "question": "How many nights does Hanukkah last?",
+        "answers": ["8", "eight"],
+        "hint": "Count the candles on the menorah, minus the helper one 🕎",
+        "note": "It celebrates a story where oil that should've lasted one night burned for eight."
+      },
+      {
+        "question": "Which grumpy green Dr. Seuss character stole Christmas?",
+        "answers": ["The Grinch", "grinch"],
+        "hint": "His heart was two sizes too small 💚",
+        "note": "The Grinch lives on Mount Crumpit with his dog, Max."
+      },
+      {
+        "question": "Which country sends London a giant Christmas tree for Trafalgar Square every year?",
+        "answers": ["Norway"],
+        "hint": "It's a Scandinavian country, home of fjords",
+        "note": "Norway has sent one every year since 1947 as a thank-you for Britain's help in World War II."
+      }
+    ]
   }
 ]

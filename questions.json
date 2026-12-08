@@ -941,10 +941,10 @@
         "note": "Sea otters also have a pocket of loose skin under each arm where they keep their favorite rock for cracking open shellfish."
       },
       {
-        "question": "How many hearts does an octopus have?",
-        "answers": ["3", "three"],
-        "hint": "More than one, fewer than four 🐙",
-        "note": "Two hearts pump blood to the gills and one pumps it to the rest of the body. Their blood is blue, too!"
+        "question": "Most of an octopus's brain cells aren't in its head. Where are they?",
+        "answers": ["In its arms", "arms", "its arms", "the arms", "in the arms", "arm", "tentacles", "in its tentacles", "legs", "in its legs"],
+        "hint": "It has eight of them 🐙",
+        "note": "About two-thirds of an octopus's neurons are in its arms, so each arm can taste, feel, and make decisions on its own. Octopuses also have three hearts and blue blood!"
       },
       {
         "question": "Which bird is the only one that can fly backwards?",
